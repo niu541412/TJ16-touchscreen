@@ -1,3 +1,5 @@
+![Tianjiao 16 AIO](天骄16-AIO.jpg)
+
 # TJ16 Touchscreen
 
 [中文说明](README.md)
@@ -257,19 +259,6 @@ as:
 - `TWO_FINGER_SCROLL_STEP`
 - `SYSTEM_GESTURE_TRIGGER_DISTANCE`
 - `SYSTEM_PINCH_TRIGGER_DISTANCE`
-
-## Icons
-
-The app icon and menu bar icon are generated from `image.png`. Generated assets
-are stored in:
-
-```text
-packaging/assets/
-packaging/TJTouch.iconset/
-```
-
-The menu bar icon is a macOS template icon: the cyan body becomes the system
-menu bar color, and the yellow strokes are cut out as transparent holes.
 
 ## Implementation Notes
 

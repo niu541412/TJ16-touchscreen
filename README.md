@@ -1,3 +1,5 @@
+![天骄16 AIO](天骄16-AIO.jpg)
+
 # TJ16 Touchscreen 说明
 
 [English](README_en.md)
@@ -236,17 +238,6 @@ open .build/TJTouch.app
 - `TWO_FINGER_SCROLL_STEP`
 - `SYSTEM_GESTURE_TRIGGER_DISTANCE`
 - `SYSTEM_PINCH_TRIGGER_DISTANCE`
-
-## 图标
-
-app 图标和菜单栏图标从 `image.png` 生成，生成后的资源位于：
-
-```text
-packaging/assets/
-packaging/TJTouch.iconset/
-```
-
-菜单栏图标是 macOS template 图标：浅蓝色主体会变成系统菜单栏颜色，黄色线条会被挖空为透明。
 
 ## 当前实现说明
 
